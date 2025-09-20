@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background: #f0f2f5;
+  color: #333;
+}
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+h1, h2 { color: #222; }
+h1 { font-size: 28px; border-bottom: 3px solid #007bff; padding-bottom: 10px; margin-bottom: 25px; }
+h2 { font-size: 22px; margin-top: 30px; }
+
+form input, form select, form textarea, form button {
+  display:block;
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+}
+button {
+  background:#007bff;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+button:hover { background:#0056b3; }
+
+table {
+  width:100%;
+  border-collapse: collapse;
+  margin-top:15px;
+}
+table th, table td {
+  border:1px solid #ddd;
+  padding:12px;
+  text-align:center;
+}
+table th {
+  background:#007bff;
+  color:white;
+}
+table tr:nth-child(even) { background:#f9f9f9; }
+
+.banner {
+  width:100%;
+  max-height:280px;
+  object-fit:cover;
+  border-radius:12px;
+  margin-bottom:25px;
+}
+.thumb {
+  width:220px;
+  border-radius:12px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.flex { display:flex; align-items:flex-start; gap:20px; }
+
+.avisos-box, .reservas-box {
+  background:#f8f9fa;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:30px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.avisos-box ul li {
+  margin-bottom:12px;
+  border-left:5px solid #007bff;
+  padding-left:10px;
+  background:#fff;
+  border-radius:6px;
+  padding:10px;
+}
+
+textarea {
+  width:100%;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  resize:vertical;
+}
+
+.danger { background:#dc3545; color:#fff; border:none; padding:6px 10px; border-radius:6px; cursor:pointer; }
+.neutral { background:#6c757d; color:#fff; border:none; padding:6px 10px; border-radius:6px; cursor:pointer; }
+.success { background:#28a745; color:#fff; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; }
+
